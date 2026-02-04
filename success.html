@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <title>Activación exitosa</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, minimun-sacale=1.0">
+    <meta name="description" content="Página de confirmación de activación exitosa">
+    
+    <link rel="icon" href="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/icon.ico?v=1747812858677">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #007bff;
+            --text-primary: #333;
+            --text-secondary: #777;
+            --text-light: #555;
+            --bg-white: #fff;
+            --bg-light: rgba(255, 255, 255, 0.9);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            --border-color: #f0f0f0;
+            --footer-bg: rgba(0, 0, 0, 0.5);
+            --footer-text: #fff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html, body {
+            min-height: 100vh;
+            font-family: 'Roboto', sans-serif;
+            background-image: url("3_57fee22710b04cebe1d5.svg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            color: var(--text-primary);
+            line-height: 1.5;
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 480px;
+            width: 90%;
+            background-color: var(--bg-light);
+            padding: 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+            margin-bottom: 20px;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .container img {
+            width: 100px;
+            margin-bottom: 20px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .titlex {
+            font-family: 'Open Sans', sans-serif;
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .psg img {
+            width: 150px;
+            margin-bottom: 25px;
+        }
+
+        /* Sección de Orden de Compra */
+        .order-info {
+            background-color: var(--bg-white);
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: var(--shadow);
+            border-radius: 10px;
+            text-align: left;
+            border-top: 5px solid var(--primary-color);
+        }
+
+        .order-info h3 {
+            font-size: 20px;
+            margin-bottom: 12px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .order-info p {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 10px;
+            line-height: 1.5;
+        }
+
+        .order-info .label {
+            font-weight: bold;
+            color: var(--text-primary);
+        }
+
+        .order-info .info {
+            color: var(--text-light);
+        }
+
+        .order-info .divider {
+            height: 1px;
+            background-color: var(--border-color);
+            margin: 10px 0;
+        }
+
+        .order-info .icon {
+            font-size: 16px;
+            margin-right: 8px;
+            color: var(--primary-color);
+        }
+
+        /* Contador de redirección */
+        .redirect-notice {
+            margin-top: 20px;
+            font-size: 14px;
+            color: var(--text-secondary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .redirect-notice .countdown {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin: 0 5px;
+            font-size: 16px;
+        }
+
+        .redirect-notice .cancel-link {
+            margin-left: 10px;
+            color: var(--primary-color);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .redirect-notice .cancel-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Pie de página centrado en la parte inferior */
+        .footer {
+            width: 100%;
+            background-color: var(--footer-bg);
+            color: var(--footer-text);
+            text-align: center;
+            padding: 15px 0;
+        }
+
+        .footer a {
+            color: var(--footer-text);
+            text-decoration: none;
+            margin: 0 10px;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .success-animation {
+            animation: pulse 2s infinite;
+        }
+
+        /* Media Queries para mejorar la experiencia móvil */
+        @media (max-width: 768px) {
+            .container {
+                padding: 25px;
+            }
+
+            .titlex {
+                font-size: 20px;
+            }
+
+            .subtitle {
+                font-size: 12px;
+            }
+
+            .order-info {
+                padding: 15px;
+            }
+
+            .order-info h3 {
+                font-size: 18px;
+            }
+
+            .order-info p {
+                font-size: 12px;
+            }
+
+            .footer a {
+                font-size: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            html, body {
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 20px;
+            }
+
+            .titlex {
+                font-size: 18px;
+            }
+
+            .subtitle {
+                font-size: 12px;
+            }
+
+            .order-info h3 {
+                font-size: 16px;
+            }
+
+            .order-info p {
+                font-size: 12px;
+            }
+
+            .footer a {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-content">
+        <section id="lc" aria-labelledby="success-title" aria-describedby="success-description">
+            <div class="container">
+                <img src="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/logo.png?v=1747812880070" alt="Logo">
+                <h2 class="titlex" id="success-title">Pago exitoso</h2>
+                <div class="psg">
+                    <img src="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/psuccess.gif?v=1747812885286" alt="Animación de éxito" class="success-animation">
+                </div>
+                <p class="subtitle" id="success-description">Tu cuenta ha sido activada exitosamente, gracias por seguir usando nuestros servicios.</p>
+
+                <!-- Sección de Orden de Compra -->
+                <div class="order-info" role="region" aria-labelledby="order-title">
+                    <h3 id="order-title">ORDEN DE COMPRA</h3>
+                    <p><span class="label"><i class="icon" aria-hidden="true">#</i>Número de Orden:</span> <span class="info">OC-2025-001</span></p>
+                    <div class="divider"></div>
+                    <p><span class="label"><i class="icon" aria-hidden="true">🏢</i>Proveedor:</span></p>
+                    <p><span class="label"><i class="icon" aria-hidden="true">🏷️</i>Nombre:</span> <span class="info">Microsoft S.A.</span></p>
+                    <p><span class="label"><i class="icon" aria-hidden="true">📍</i>Dirección:</span> <span class="info">One Microsoft Way, Redmond, WA 98052</span></p>
+                    <p><span class="label"><i class="icon" aria-hidden="true">📞</i>Teléfono:</span> <span class="info">+153 456 7890</span></p>
+                </div>
+
+                <!-- Contador de redirección -->
+                <div class="redirect-notice" role="status" aria-live="polite">
+                    Serás redirigido automáticamente en <span class="countdown" id="countdown">3</span> segundos.
+                    <a href="#" id="cancel-redirect" class="cancel-link">Cancelar</a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Pie de página al final -->
+    <footer class="footer">
+        <a href="#">Términos de uso</a> |
+        <a href="#">Privacidad y cookies</a> |
+        <a href="#">...</a><br />
+        Usa la exploración privada si este no es tu dispositivo. <a href="#">Más información</a>.
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            let countdown = 3;
+            const countdownElement = document.getElementById('countdown');
+            const cancelRedirect = document.getElementById('cancel-redirect');
+            let redirectTimer;
+            
+            // Función para actualizar el contador
+            function updateCountdown() {
+                countdownElement.textContent = countdown;
+                countdown--;
+                
+                if (countdown < 0) {
+                    clearInterval(redirectTimer);
+                    window.location.href = "https://www.msn.com/";
+                }
+            }
+            
+            // Iniciar el contador
+            updateCountdown();
+            redirectTimer = setInterval(updateCountdown, 1000);
+            
+            // Cancelar redirección
+            cancelRedirect.addEventListener('click', function(e) {
+                e.preventDefault();
+                clearInterval(redirectTimer);
+                
+                // Actualizar el mensaje
+                const redirectNotice = document.querySelector('.redirect-notice');
+                redirectNotice.innerHTML = 'La redirección ha sido cancelada. <a href="https://www.msn.com/" class="cancel-link">Continuar manualmente</a>';
+                
+                // Notificar a lectores de pantalla
+                const notification = document.createElement('div');
+                notification.setAttribute('role', 'status');
+                notification.setAttribute('aria-live', 'polite');
+                notification.className = 'sr-only';
+                notification.textContent = 'La redirección automática ha sido cancelada';
+                document.body.appendChild(notification);
+                
+                // Eliminar notificación después de unos segundos
+                setTimeout(function() {
+                    document.body.removeChild(notification);
+                }, 3000);
+            });
+        });
+    </script>
+</body>
+
+</html>

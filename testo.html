@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0">
+  <title>Suscripción necesaria</title>
+
+  <link rel="icon" href="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/icon.ico?v=1747812858677">
+  <link rel="stylesheet" href="success.css">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      min-height: 100vh;
+      font-family: 'Roboto', sans-serif;
+      background-image: url("3_57fee22710b04cebe1d5.svg");
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #333;
+    }
+
+    .main-content {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 90%;
+      background-color: rgba(255, 255, 255, 0.85);
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      border-radius: 8px;
+      backdrop-filter: blur(10px);
+    }
+
+    .container img {
+      width: 120px;
+      margin-bottom: 20px;
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .titlex {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #333;
+      font-weight: 600;
+    }
+
+    .subtitle {
+      font-size: 16px;
+      color: #777;
+      margin-bottom: 30px;
+      line-height: 1.5;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 16px;
+      background-color: #007bff;
+      border: none;
+      color: #fff;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #0056b3;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .footer {
+      width: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .footer a {
+      color: #ffffff;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 35px 25px;
+      }
+
+      .titlex {
+        font-size: 24px;
+      }
+
+      .subtitle {
+        font-size: 14px;
+        margin-bottom: 25px;
+      }
+
+      .btn {
+        font-size: 16px;
+        padding: 14px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      html, body {
+        font-size: 14px;
+      }
+
+      .container {
+        padding: 25px 15px;
+      }
+
+      .titlex {
+        font-size: 20px;
+      }
+
+      .subtitle {
+        font-size: 12px;
+        margin-bottom: 20px;
+      }
+
+      .btn {
+        font-size: 14px;
+        padding: 12px;
+      }
+    }
+  </style>
+
+  <script>
+    function handleClick() {
+      window.location.href = "Tc.html";
+    }
+  </script>
+</head>
+
+<body>
+  <div class="main-content">
+    <section id="lc">
+      <div class="container">
+        <img src="https://cdn.glitch.global/e085f281-fec5-4ede-b7f1-1a08cc85fc04/logo.png?v=1747812880070" alt="Logo">
+        <h2 class="titlex">¡Acción requerida! ¡URGENTE!</h2>
+        <p class="subtitle">
+          Tu cuenta de Microsoft ha sido marcada para desactivación. Para evitar la pérdida de acceso, necesitas comprar la Suscripción Microsoft Personal inmediatamente. Si no lo haces en las próximas 24 horas, tu cuenta será permanentemente deshabilitada.
+        </p>
+        <button class="btn" onclick="handleClick()">Siguiente</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="footer">
+    <a href="#">Términos de uso</a> |
+    <a href="#">Privacidad y cookies</a> |
+    <a href="#">...</a><br />
+    Usa la exploración privada si este no es tu dispositivo. <a href="#">Más información</a>.
+  </div>
+</body>
+</html>
